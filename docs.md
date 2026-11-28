@@ -10,7 +10,7 @@
 
 **V2ray / Xray 免费订阅：**
 
-`https://raw.githubusercontent.com/jiuzhiecloud/free-sub/refs/heads/main/data/sub.txt`
+`https://raw.githubusercontent.com/jiuzhiecloud/free-node/refs/heads/main/data/sub.txt`
 
 `https://raw.githubusercontent.com/jiuzhiecloud/nodesub/refs/heads/main/sub.txt`
 
