@@ -10,9 +10,9 @@
 
 **V2ray / Xray 免费订阅：**
 
-`https://raw.githubusercontent.com/jiuzhiecloud/free-node/refs/heads/main/data/sub.txt`
-
 `https://raw.githubusercontent.com/jiuzhiecloud/nodesub/refs/heads/main/sub.txt`
+
+`https://raw.githubusercontent.com/jiuzhiecloud/free-node/refs/heads/main/data/sub.txt`
 
 [![下载软件](https://img.shields.io/badge/点击下载-brightgreen?style=for-the-badge&logo=android)](https://github.com/jiuzhiecloud/v2rayNG/releases/download/v2.2.6_custom_02/v2rayNG_2.2.6_arm64-v8a.apk)
 [![加入QQ群](https://img.shields.io/badge/🐧一键加群-12B7F5?style=for-the-badge&logo=tencent-qq&logoColor=white)](https://qm.qq.com/cgi-bin/qm/qr?k=pEVRR_CjLCyqEfCmlNlQ6DjaoJjJ1Up3&jump_from=webapi&authKey=wlQjbg3mlKICtYxL0wcYXA1AKt+tQBXSSMLcDqbbSJP3F2fo4gyWpREEtDaaSgpp)
@@ -21,4 +21,4 @@
 
 更新于
 
-> ⏱️ 节点状态最后自动更新于 2026-11-28 13:01:12
+> ⏱️ 节点状态最后自动更新于 2026-11-28 14:53:18
